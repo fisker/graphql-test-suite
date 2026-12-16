@@ -535,5 +535,10 @@ export default [
     "name": "apollo-rs/parser/ok/0043_interface_type_definition_without_fields.graphql",
     "error": false,
     "input": "\"An interface with no fields\"\ninterface AnInterfaceWithoutFields\n\nextend interface AnInterfaceWithoutFields {\n  id: ID!\n}\n"
+  },
+  {
+    "name": "apollo-rs/parser/ok/0045_unicode_escapes.graphql",
+    "error": false,
+    "input": "{ field(arg: \"\\u{1F4A9} \\uD83D\\uDCA9 💩\") }\n"
   }
 ]
